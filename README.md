@@ -1,4 +1,4 @@
-# Tanveer Dhillon — Behavioral Data Scientist & Psychometric SaaS Engineer
+# Tanveer — Behavioral Data Scientist & Psychometric SaaS Engineer
 
 **B.A. Psychology, Simon Fraser University (Canada) · Final Semester B.Sc. Data Science, USIU-Africa (Nairobi, Kenya)**
 
