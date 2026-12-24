@@ -1,76 +1,49 @@
-# Tanveer — Behavioral Data Scientist & Psychometric SaaS Engineer
+# Tanveer
 
-**B.A. Psychology, Simon Fraser University (Canada) · Final Semester B.Sc. Data Science, USIU-Africa (Nairobi, Kenya)**
+**Data Scientist · Applied ML Engineer · Quantitative Psychology (`B.A. SFU`, `B.Sc. USIU-Africa`)**
 
-Building data-science-backed SaaS products and decision engines uniting cognitive psychology & psychometrics with probabilistic & causal ML.
+I build probabilistic machine learning, causal inference, and NLP pipelines that solve high-stakes human and operational problems—bridging Bayesian uncertainty quantification, behavioral theory, and decision-ready applications.
 
-[![Live Portfolio Hub](https://img.shields.io/badge/Live_Portfolio_Hub-tanveerd1.github.io-38BDF8?style=for-the-badge&logo=githubpages&logoColor=0B0E14)](https://tanveerd1.github.io/)
-[![SurveyClean AI](https://img.shields.io/badge/Live_SaaS-SurveyClean_AI-22C55E?style=for-the-badge&logo=streamlit&logoColor=white)](https://surveyclean-ai.streamlit.app/)
-[![BehaviorOS Engine](https://img.shields.io/badge/Flagship-BehaviorOS_Engine-E5A93C?style=for-the-badge&logo=fastapi&logoColor=0B0E14)](https://tanveerd1.github.io/behavior-os-engine/)
-[![GitHub Profile](https://img.shields.io/badge/GitHub-TanveerD1-181E2C?style=for-the-badge&logo=github&logoColor=F1F5F9)](https://github.com/TanveerD1)
+Open to **Data Science, Applied ML, and Research Data Scientist** roles across humanitarian, climate, health, and impact-focused organizations.
 
----
-
-## Featured Flagship: BehaviorOS Engine
-
-**[BehaviorOS Engine](https://github.com/TanveerD1/behavior-os-engine)** is a multi-tenant **Behavioral Intelligence SaaS monorepo** combining psychometric survey auditing, 2PL Item Response Theory (IRT), CPU-only qualitative NLP friction extraction (TF-IDF + NMF), Kaplan-Meier survival analysis, LightGBM T-Learner uplift optimization, and automated boardroom PDF reporting.
-
-- **Stack & Ops:** `FastAPI` (`X-API-Key` auth, quota metering, OpenAPI) · `SQLAlchemy` (SQLite / PostgreSQL-ready) · `Streamlit` console · `Docker Compose` · `GitHub Actions` CI · `FPDF2` memos
-- **Explore:** [Live Showcase Dashboard](https://tanveerd1.github.io/behavior-os-engine/) · [GitHub Repository](https://github.com/TanveerD1/behavior-os-engine) · [Sample Boardroom PDF Memo](https://github.com/TanveerD1/behavior-os-engine/blob/main/outputs/BehaviorOS_Boardroom_Diagnostic_Memo.pdf)
+[Portfolio Hub](https://tanveerd1.github.io/) · [Climate-Behavioral Flagship](https://github.com/TanveerD1/climate-behavioral-response-pipeline) · [BehaviorOS Engine](https://github.com/TanveerD1/behavior-os-engine) · [GitHub](https://github.com/TanveerD1)
 
 ---
 
-## Portfolio Matrix (12 Systems + 2 B2B Micro-SaaS Apps)
+## Flagship Spotlight — [`climate-behavioral-response-pipeline`](https://github.com/TanveerD1/climate-behavioral-response-pipeline)
 
-### Flagship SaaS & Micro-SaaS
+An end-to-end, offline-ready humanitarian intelligence system for the **Horn of Africa drought & heatwave crisis (Kenya, Somalia, Ethiopia)** linking geospatial mental-health triage, Bayesian time-series forecasting, psycholinguistic framing diagnostics, and risk-averse causal targeting—executing in **`8.58s`** on CPU with an interactive 4-tab Streamlit command dashboard.
 
-| System | SaaS / Business Use Case | Code & Live Links |
-| --- | --- | --- |
-| **BehaviorOS Engine** | Multi-tenant REST API + SaaS console unifying survey sanitization, 2PL IRT, NLP themes, survival analysis, uplift ROI, and PDF boardroom memos. | [Repo](https://github.com/TanveerD1/behavior-os-engine) · [Live](https://tanveerd1.github.io/behavior-os-engine/) |
-| **SurveyClean AI** | Self-serve psychometric survey audit SaaS detecting speeders, straight-liners, Cronbach's α, and EFA cross-loadings with downloadable PDF appendices. | [Live SaaS](https://surveyclean-ai.streamlit.app/) · [Repo](https://github.com/TanveerD1/behavioral-micro-saas-suite) |
-| **ChurnLens** | Self-serve churn & onboarding SaaS surfacing Kaplan-Meier retention curves, behavioral "Aha!" thresholds, XGBoost + SHAP drivers, and action-plan PDFs. | [Repo](https://github.com/TanveerD1/behavioral-micro-saas-suite) |
+- **Bayesian State-Space & Stochastic Volatility:** Carter–Kohn FFBS (`S=500`) + Ornstein–Uhlenbeck particle filter (`Nₚ=400`) and Hamilton–Kim Markov regime switching achieving **`93.8%`** empirical coverage on 90% HDIs and **`+40.0%`** CRPS skill over persistence.
+- **Probabilistic EPPM Framing NLP:** Extended Parallel Process Model diagnostics with 200-draw Beta–Binomial / Dirichlet epistemic uncertainty, **`16.7%`** human-in-the-loop (HITL) routing, EWMA drift tracking, and **`+0.81`** mean efficacy lift via automated rewrites.
+- **Causal Uplift & "Do No Harm" Optimization:** 5-fold cross-fitted LightGBM X-Learner with Empirical Bayes partial pooling (`ICC = 0.21`) and `CVaR₉₀` risk-averse targeting (**`+31.2%`** expected adoptions per `$100k` — `2,005` vs. `1,528` deterministic — shielding **`2,503`** high-distress households from backfire).
 
-### Psychometrics & Measurement
+![Bayesian State-Space Forecast & Stochastic Volatility Preview](https://raw.githubusercontent.com/TanveerD1/climate-behavioral-response-pipeline/main/assets/bayesian_state_space_forecast.png)
 
-| System | SaaS / Business Use Case | Code & Live Links |
-| --- | --- | --- |
-| **Psychometric Survey Sanitizer** | Automated response-quality auditing, exclusion ledgers, Cronbach's α reliability checks, and Varimax EFA diagnostics for research and CX teams. | [Repo](https://github.com/TanveerD1/psychometric-survey-sanitizer) · [Live](https://tanveerd1.github.io/psychometric-survey-sanitizer/) |
-| **2PL IRT & Adaptive Testing (CAT) Engine** | Item Response Theory calibration and computerized adaptive testing to cut assessment length while preserving measurement precision. | [Repo](https://github.com/TanveerD1/irt-adaptive-testing-engine) · [Live](https://tanveerd1.github.io/irt-adaptive-testing-engine/) |
-| **LLM Qualitative Survey Quantifier** | Automated open-ended verbatim coding (TF-IDF + NMF), Cohen's κ validation, and regression-ready behavioral barrier exports. | [Repo](https://github.com/TanveerD1/llm-qualitative-survey-quantifier) · [Live](https://tanveerd1.github.io/llm-qualitative-survey-quantifier/) |
-
-### Causal Inference & Bayesian ML
-
-| System | SaaS / Business Use Case | Code & Live Links |
-| --- | --- | --- |
-| **Causal Uplift & HTE Lab** | Cross-fitted LightGBM S-, T-, and X-Learner benchmarking for Conditional Average Treatment Effects (CATE) and profit-maximizing targeting policies. | [Repo](https://github.com/TanveerD1/causal-uplift-hte-lab) · [Live](https://tanveerd1.github.io/causal-uplift-hte-lab/) |
-| **Bayesian A/B/C Testing Decision Engine** | Conjugate Beta-Binomial & Gamma-Poisson experimentation with expected-loss stopping rules and ROPE thresholds for growth and CRO teams. | [Repo](https://github.com/TanveerD1/bayesian-ab-testing-decision-engine) · [Live](https://tanveerd1.github.io/bayesian-ab-testing-decision-engine/) |
-| **Hierarchical Bayesian Impact Model** | Multi-level partial pooling & Empirical Bayes mixed-effects modeling (`MixedLM`) for sparse, unbalanced multi-site evaluations. | [Repo](https://github.com/TanveerD1/hierarchical-bayesian-impact-model) · [Live](https://tanveerd1.github.io/hierarchical-bayesian-impact-model/) |
-| **Bayesian Behavioral Changepoint Detector** | Online changepoint detection (BOCPD, Student-*t* predictive) + 4-state Gaussian HMM early-warning alerts for engagement regime shifts. | [Repo](https://github.com/TanveerD1/bayesian-behavioral-changepoint-detector) · [Live](https://tanveerd1.github.io/bayesian-behavioral-changepoint-detector/) |
-
-### Churn, Product Growth & Fintech
-
-| System | SaaS / Business Use Case | Code & Live Links |
-| --- | --- | --- |
-| **SaaS Behavioral Churn & Uplift** | Kaplan-Meier survival diagnostics, XGBoost + SHAP churn drivers, and T-Learner retention targeting that stops wasting budget on sure-things and lost-causes. | [Repo](https://github.com/TanveerD1/saas-behavioral-churn-uplift) · [Live](https://tanveerd1.github.io/saas-behavioral-churn-uplift/) |
-| **Onboarding Funnel Cognitive Friction Mapper** | Discrete-time Markov Chain flow diagnostics, backward-loop detection, and Shannon hesitation entropy to pinpoint the highest-ROI UX bottleneck. | [Repo](https://github.com/TanveerD1/onboarding-funnel-cognitive-friction-mapper) · [Live](https://tanveerd1.github.io/onboarding-funnel-cognitive-friction-mapper/) |
-| **Subscription Engagement Flow & Churn Engine** | Session-progression modeling, engagement-flow transition scoring, and churn-risk diagnostics for recurring subscription products. | [Repo](https://github.com/TanveerD1/subscription-engagement-flow-and-churn-engine) · [Live](https://tanveerd1.github.io/subscription-engagement-flow-and-churn-engine/) |
-| **Mobile-Money Behavioral Credit Scoring** | Calibrated LightGBM PD scorecard (0–1000 scale), SHAP adverse-action reason codes, and urban/rural fairness auditing for thin-file lenders. | [Repo](https://github.com/TanveerD1/mobile-money-behavioral-credit-scoring) · [Live](https://tanveerd1.github.io/mobile-money-behavioral-credit-scoring/) |
+[Explore Repository](https://github.com/TanveerD1/climate-behavioral-response-pipeline) · [Narrative Mastery Notebook](https://github.com/TanveerD1/climate-behavioral-response-pipeline/blob/main/notebooks/end_to_end_narrative.ipynb) · [Methodology & Math](https://github.com/TanveerD1/climate-behavioral-response-pipeline/blob/main/docs/methodology.md)
 
 ---
 
-## Core Tech Stack
+## Selected Repositories
 
-![Python](https://img.shields.io/badge/Python-181E2C?style=flat-square&logo=python&logoColor=38BDF8)
-![FastAPI](https://img.shields.io/badge/FastAPI-181E2C?style=flat-square&logo=fastapi&logoColor=22C55E)
-![SciPy / Statsmodels](https://img.shields.io/badge/SciPy_%2F_Statsmodels-181E2C?style=flat-square&logo=scipy&logoColor=38BDF8)
-![XGBoost / LightGBM](https://img.shields.io/badge/XGBoost_%2F_LightGBM-181E2C?style=flat-square&logo=scikitlearn&logoColor=E5A93C)
-![SHAP](https://img.shields.io/badge/SHAP-181E2C?style=flat-square&logo=plotly&logoColor=38BDF8)
-![Lifelines](https://img.shields.io/badge/Lifelines-181E2C?style=flat-square&logo=pandas&logoColor=22C55E)
-![Streamlit](https://img.shields.io/badge/Streamlit-181E2C?style=flat-square&logo=streamlit&logoColor=E5A93C)
-![SQLAlchemy](https://img.shields.io/badge/SQLAlchemy-181E2C?style=flat-square&logo=sqlalchemy&logoColor=F1F5F9)
-![Docker](https://img.shields.io/badge/Docker-181E2C?style=flat-square&logo=docker&logoColor=38BDF8)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-181E2C?style=flat-square&logo=githubactions&logoColor=F1F5F9)
+| Project | Focus & Methods | Stack |
+| --- | --- | --- |
+| [**behavior-os-engine**](https://github.com/TanveerD1/behavior-os-engine) | Multi-tenant behavioral intelligence API & console unifying survey auditing, 2PL IRT, NLP themes, survival analysis, uplift ROI, and PDF memos. | `FastAPI`, `SQLAlchemy`, `Streamlit`, `Docker` |
+| [**causal-uplift-hte-lab**](https://github.com/TanveerD1/causal-uplift-hte-lab) | Cross-fitted S-, T-, and X-Learner benchmarks for CATE estimation, Qini curves, AUUC, PEHE, and net policy ROI. | `Python`, `LightGBM`, `SciPy` |
+| [**bayesian-behavioral-changepoint-detector**](https://github.com/TanveerD1/bayesian-behavioral-changepoint-detector) | Student-*t* Bayesian Online Changepoint Detection (BOCPD) + 4-state Gaussian HMM for early-warning regime shifts. | `Python`, `NumPy`, `SciPy` |
+| [**hierarchical-bayesian-impact-model**](https://github.com/TanveerD1/hierarchical-bayesian-impact-model) | Multi-level partial pooling & Empirical Bayes modeling vs. naive OLS for sparse multi-site public-health and policy evaluations. | `Python`, `Statsmodels`, `SciPy` |
+| [**bayesian-ab-testing-decision-engine**](https://github.com/TanveerD1/bayesian-ab-testing-decision-engine) | Conjugate Beta–Binomial & Gamma–Poisson experimentation with ROPE equivalence and expected-loss sequential stopping. | `Python`, `SciPy`, `Plotly` |
+| [**irt-adaptive-testing-engine**](https://github.com/TanveerD1/irt-adaptive-testing-engine) | 2PL Item Response Theory (MML-EM) and Computerized Adaptive Testing (CAT) cutting assessment length by 57% at `SE(θ) < 0.30`. | `Python`, `NumPy`, `SciPy` |
+| [**llm-qualitative-survey-quantifier**](https://github.com/TanveerD1/llm-qualitative-survey-quantifier) | Automated verbatim barrier quantification (TF-IDF + KL-NMF), Cohen's κ validation, and regression-ready exports. | `Python`, `scikit-learn` |
+| [**psychometric-survey-sanitizer**](https://github.com/TanveerD1/psychometric-survey-sanitizer) | Automated response-quality auditing, Cronbach's α reliability checks, and Exploratory Factor Analysis for M&E and research teams. | `Python`, `pandas`, `SciPy` |
+| [**mobile-money-behavioral-credit-scoring**](https://github.com/TanveerD1/mobile-money-behavioral-credit-scoring) | Calibrated LightGBM PD scorecard (`0–1000`), SHAP adverse-action reason codes, and urban/rural fairness audits. | `Python`, `LightGBM`, `SHAP` |
+| [**saas-behavioral-churn-uplift**](https://github.com/TanveerD1/saas-behavioral-churn-uplift) | Kaplan–Meier survival modeling, XGBoost + SHAP churn drivers, and Two-Model Uplift retention targeting. | `Python`, `XGBoost`, `Lifelines` |
+| [**behavioral-micro-saas-suite**](https://github.com/TanveerD1/behavioral-micro-saas-suite) | Three self-serve Streamlit analytics apps (*SurveyClean AI*, *ChurnLens*, *StratagemLab*) with PDF reporting and licensing. | `Streamlit`, `Plotly`, `FPDF2` |
 
 ---
 
-> **Methodology & Data Note:** All public benchmarks and interactive demos run CPU-only on deterministic synthetic datasets (`seed=42`) engineered to mirror real-world behavioral, survey, and subscription structures—no proprietary client data is published.
+## Core Technical Stack
+
+- **Probabilistic & Causal ML:** Bayesian Structural Time Series (Kalman/FFBS), Stochastic Volatility, PyMC, EconML, Uplift Modeling (X-Learner), Empirical Bayes, CVaR Optimization
+- **NLP & Deep Learning:** PyTorch, HuggingFace Transformers, Zero-Shot & Psycholinguistic Classification, Epistemic Uncertainty Calibration
+- **Geospatial, Data & Apps:** Python, GeoPandas, SciPy, LightGBM, SQL, Streamlit, Plotly, Jupyter
